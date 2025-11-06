@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перетягування тексту</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Перетягування тексту</h1>
+
+        <div class="input-section">
+            <input type="text" id="textInput" placeholder="Введіть текст...">
+            <button id="submitBtn">Показати текст</button>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <div id="resultText"></div>
+        </div>
+
+        <div class="instructions">
+            <h3>Інструкція:</h3>
+            <ul>
+                <li>Введіть текст та натисніть кнопку "Показати текст"</li>
+                <li>Клікніть на символ, щоб виділити його</li>
+                <li>Утримуючи Ctrl, клікайте на символи для множинного виділення</li>
+                <li>Затисніть мишу та перетягніть для виділення прямокутної області</li>
+                <li>Перетягніть виділені символи в будь-яке місце</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
